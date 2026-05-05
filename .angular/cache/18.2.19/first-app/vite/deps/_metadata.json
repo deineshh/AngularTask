@@ -1,0 +1,58 @@
+{
+  "hash": "aaadb0f2",
+  "configHash": "9ef1592b",
+  "lockfileHash": "51d7fce9",
+  "browserHash": "b7a27c75",
+  "optimized": {
+    "@angular/cdk/a11y": {
+      "src": "../../../../../../node_modules/@angular/cdk/fesm2022/a11y.mjs",
+      "file": "@angular_cdk_a11y.js",
+      "fileHash": "d9ebf564",
+      "needsInterop": false
+    },
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "b0b0496b",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "aadbd312",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "9ae6d7e3",
+      "needsInterop": false
+    },
+    "@angular/material/slide-toggle": {
+      "src": "../../../../../../node_modules/@angular/material/fesm2022/slide-toggle.mjs",
+      "file": "@angular_material_slide-toggle.js",
+      "fileHash": "56f9d4e8",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "56254e15",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-DZ2P7U2T": {
+      "file": "chunk-DZ2P7U2T.js"
+    },
+    "chunk-T6SJ56DW": {
+      "file": "chunk-T6SJ56DW.js"
+    },
+    "chunk-QPHSHCXP": {
+      "file": "chunk-QPHSHCXP.js"
+    },
+    "chunk-WFAPE6MN": {
+      "file": "chunk-WFAPE6MN.js"
+    }
+  }
+}

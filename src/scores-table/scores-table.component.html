@@ -1,0 +1,22 @@
+<table *ngIf="scores().length > 0; else noData" class="scores-table">
+  <thead>
+    <tr>
+      <th>Full Name</th>
+      <th>Nickname</th>
+      <th>Level</th>
+      <th>Average Accuracy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let player of scores()">
+      <td>{{ player.fullName }}</td>
+      <td>{{ player.nickName }}</td>
+      <td>{{ player.level }}</td>
+      <td>{{ player.avgAccuracy | number:'1.0-2' }}%</td>
+    </tr>
+  </tbody>
+</table>
+
+<ng-template #noData>
+  <p>No players yet.</p>
+</ng-template>

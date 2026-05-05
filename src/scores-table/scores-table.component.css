@@ -1,0 +1,34 @@
+.scores-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.scores-table thead {
+  background: linear-gradient(135deg, #7c5cff, #ff4ecd);
+  color: white;
+}
+
+.scores-table th,
+.scores-table td {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.scores-table tbody tr {
+  border-bottom: 1px solid #2f3140;
+  transition: 0.2s ease;
+}
+
+.scores-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+ng-template p {
+  color: #aaa;
+  font-size: 14px;
+}

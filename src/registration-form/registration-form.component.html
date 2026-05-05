@@ -1,0 +1,19 @@
+<form [formGroup]="fg" (ngSubmit)="StartGame()" class="main-form">
+  <label class="form-label">
+    First and Last Name:
+    <app-name-fields [minLen]="3" [maxLen]="10" formControlName="nameFields"></app-name-fields>
+  </label>
+  <br />
+  
+  <label class="form-label">
+    Nickname:
+    <input formControlName="nickName" class="form-input" />
+  </label>
+  <br />
+
+  <app-message [error]="successMessage" severity="success"></app-message>
+  <app-message [error]="errorMessage" severity="error"></app-message>
+
+  <button type="button" (click)="clear()" class="btn btn-clear">Clear</button>
+  <button type="submit" class="btn btn-save">Start the game</button>
+</form>

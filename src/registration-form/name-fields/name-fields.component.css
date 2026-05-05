@@ -1,0 +1,19 @@
+div[formGroup] {
+  display: flex;
+  gap: 10px;
+}
+
+.form-input {
+  padding: 10px 14px;
+  margin-right: 5px;
+  border-radius: 10px;
+  border: 1px solid #3a3c4a;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: #7c5cff;
+  box-shadow: 0 0 0 2px rgba(124, 92, 255, 0.3);
+}
